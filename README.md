@@ -39,7 +39,7 @@ $$\sigma_t^2 = \omega + \alpha \varepsilon_{t-1}^2 + \beta \sigma_{t-1}^2$$
 
 $$\hat{\sigma}_{t+1,\text{hybrid}} = \hat{\sigma}_{t+1,\text{GARCH}} + \hat{e}_{t+1,\text{seq}}$$
 
-Where $\sigma_t^2$ is conditional variance, $\hat{\sigma}_{t+1,\text{GARCH}}$ is the GARCH(1,1) volatility forecast, and $\hat{e}_{t+1,\text{seq}}$ is the sequence-model residual adjustment for regime risk monitoring.
+Where $\sigma_t^2$ is conditional variance, the GARCH(1,1) term captures baseline volatility persistence, and the sequence residual adjustment supports regime risk monitoring.
 
 ---
 
@@ -47,21 +47,21 @@ Where $\sigma_t^2$ is conditional variance, $\hat{\sigma}_{t+1,\text{GARCH}}$ is
 
 ```text
 Portfolio-Research-/
-├── .devcontainer/                  # Devcontainer configuration for Codespaces
+├── .devcontainer/                   # Devcontainer configuration for Codespaces
 ├── .github/
 │   └── workflows/
-│       └── ci.yml                  # GitHub Actions automated test workflow
-├── CrowdStrike-Risk-Model/         # Outage stress test & risk model
-├── JPM-Adyen-Merger-Model/         # Pro-forma M&A modeling
+│       └── ci.yml                   # GitHub Actions automated test workflow
+├── CrowdStrike-Risk-Model/          # Outage stress test & risk model
+├── JPM-Adyen-Merger-Model/          # Pro-forma M&A modeling
 ├── src/
-│   └── portfolio_optimizer.py      # Volatility & portfolio risk analytics
+│   └── portfolio_optimizer.py       # Volatility & portfolio risk analytics
 ├── tests/
-│   └── test_portfolio_optimizer.py # Automated pytest suite
-├── GM_Stock_Pitch.md               # General Motors equity thesis
-├── GM_Value_Pitch_Model.csv        # GM valuation model data
+│   └── test_portfolio_optimizer.py  # Automated pytest suite
+├── GM_Stock_Pitch.md                # General Motors equity thesis
+├── GM_Value_Pitch_Model.csv         # GM valuation model data
 ├── NVIDIA_SellSide_Target_Model.csv # NVDA valuation model data
 ├── Nasdaq_Stock_Pitch_Tshepo_Kotelo # NDAQ equity research pitch
-├── PLTR_Stock_Pitch                # PLTR equity research thesis
-├── Palantir_Long_Pitch_Model.csv   # PLTR valuation model data
-├── README.md                       # Research framework documentation
-└── repo_auditor.py                 # Static AST analysis governance tool
+├── PLTR_Stock_Pitch                 # PLTR equity research thesis
+├── Palantir_Long_Pitch_Model.csv    # PLTR valuation model data
+├── README.md                        # Research framework documentation
+└── repo_auditor.py                  # Static AST analysis governance tool
